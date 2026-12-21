@@ -1,13 +1,13 @@
 {
-  "sourceUrl": "https://github.com/Euro-Office",
+  "sourceUrl": "https://github.com/Oxivo-fr",
   "blocks": [
-    { "text": "Copyright (C) Ascensio System SIA, 2009-2026\nCopyright (C) 2025-2026 Euro-Office contributors" },
-    { "text": "Euro-Office is based on the original ONLYOFFICE software developed by Ascensio System SIA. Euro-Office is not affiliated with, endorsed by, or sponsored by Ascensio System SIA. ONLYOFFICE is a trademark of Ascensio System SIA." },
-    { "text": "This version was modified by the Euro-Office project between 2025-11-20 and {buildDate}. MODIFICATIONS.txt, shipped with this program, lists the modifications: release builds carry the full dated record with commit references, other builds point to the git history. The changes are also linked here: [Modifications]({modificationsUrl})" },
+    { "text": "Cette bureautique est une version modifiée du logiciel libre Euro-Office, lui-même dérivé d'ONLYOFFICE, dont le développeur d'origine est Ascensio System SIA." },
+    { "text": "Copyright (C) Ascensio System SIA, 2009-2026\nCopyright (C) 2025-2026 les contributeurs d'Euro-Office\nModifications (C) 2026 A. Comman (OXIVO)" },
+    { "text": "Programme modifié par le projet Euro-Office du 2025-11-20 au {buildDate}, puis par A. Comman (OXIVO) le {buildDate} : nom, icônes, écran de démarrage et textes Proxicloud. Le fichier MODIFICATIONS.txt et l'historique du code source détaillent ces modifications : [Modifications]({modificationsUrl})" },
     { "heading": "Licence" },
-    { "text": "This program is free software, licensed under the GNU Affero General Public License version 3 (AGPL-3.0-only) with the additional terms under its Section 7 in the LICENSE file: retention of notices and attribution, modification notices, legal notices in user interfaces, no trademark licence, and CC BY-SA 4.0 for non-code content. You may convey and modify this work under the terms of that licence: [View licence]({licenceUrl})" },
-    { "text": "This program is distributed WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE." },
-    { "text": "The complete corresponding source code for this running version is available at: [Source code]({sourceUrl})" },
-    { "commits": "Build commits" }
+    { "text": "Ce programme est un logiciel libre distribué sous la licence publique générale GNU Affero, version 3 (AGPL v3), avec les conditions supplémentaires de son article 7 figurant dans le fichier LICENSE. Il est fourni sans aucune garantie, dans les limites permises par la loi. [Lire la licence]({licenceUrl})" },
+    { "text": "Code source complet de cette version : [Code source]({sourceUrl})" },
+    { "text": "ONLYOFFICE, Euro-Office et Nextcloud sont des marques de leurs détenteurs respectifs. Proxicloud n'est ni affilié à ces projets ni approuvé par eux." },
+    { "commits": "Composants de cette version" }
   ]
 }
